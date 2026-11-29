@@ -34,3 +34,46 @@
     transform: translateY(-2px);
   }
 }
+
+.wa-pill {
+  opacity: 0;
+  transform: translateY(4px);
+  pointer-events: none;
+  animation: waPillCycle 30s ease-in-out infinite;
+}
+
+/* Si el usuario pasa el mouse por encima del contenedor, se muestra al instante */
+.wa-container:hover .wa-pill {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+  animation: none;
+}
+
+@keyframes waPillCycle {
+  0% {
+    opacity: 0;
+    transform: translateY(4px);
+    pointer-events: none;
+  }
+  4% {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+  24% {
+    opacity: 0;
+    transform: translateY(4px);
+    pointer-events: none;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(4px);
+    pointer-events: none;
+  }
+}
