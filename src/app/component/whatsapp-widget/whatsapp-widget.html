@@ -1,0 +1,73 @@
+<div class="wa-container">
+  @if (isOpen()) {
+    <div class="card shadow-lg border-0 mb-2 wa-panel" role="dialog" aria-label="Asistente de contacto WhatsApp">
+      <div class="card-header bg-success text-white d-flex justify-content-between align-items-center py-2 px-3">
+        <div class="d-flex align-items-center gap-2">
+          <i class="bi bi-chat-dots-fill fs-5"></i>
+          <div class="lh-1">
+            <div class="fw-semibold small">AI Contenidos</div>
+            <span class="opacity-75" style="font-size: 0.72rem;">Responde por WhatsApp</span>
+          </div>
+        </div>
+        <button type="button"
+                class="btn-close btn-close-white btn-sm"
+                aria-label="Cerrar"
+                (click)="close()"></button>
+      </div>
+
+      <div class="card-body bg-light p-2">
+        <div class="bg-white p-2 rounded-2 border small text-dark mb-2">
+          ¿En qué te ayudo hoy? Elige un tema o escribe tu mensaje:
+        </div>
+
+        <div class="d-flex flex-column gap-1 mb-2">
+          @for (opt of quickOptions; track opt.label) {
+            <button type="button"
+                    (click)="sendMessage(opt.message)"
+                    class="btn btn-sm btn-outline-success text-start bg-white">
+              {{ opt.label }}
+            </button>
+          }
+        </div>
+
+        <div class="input-group input-group-sm">
+          <input type="text"
+                 class="form-control"
+                 placeholder="Escribe tu consulta..."
+                 [ngModel]="customMessage()"
+                 (ngModelChange)="customMessage.set($event)"
+                 (keyup.enter)="sendMessage()">
+          <button type="button"
+                  class="btn btn-success"
+                  aria-label="Enviar por WhatsApp"
+                  (click)="sendMessage()">
+            <i class="bi bi-send-fill"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  }
+
+  <div class="d-flex align-items-center justify-content-end gap-2">
+    @if (!isOpen()) {
+      <button type="button"
+              (click)="toggle()"
+              class="d-none d-md-inline-block btn btn-light btn-sm border shadow-sm rounded-pill px-3 py-1 text-dark small wa-pill">
+        ¿Consultamos por tu proyecto?
+      </button>
+    }
+
+    <button type="button"
+            (click)="toggle()"
+            aria-label="Abrir chat de WhatsApp"
+            class="btn btn-success rounded-circle shadow-lg position-relative d-flex align-items-center justify-content-center whatsapp-float"
+            style="width: 58px; height: 58px;">
+      <i class="bi bi-whatsapp fs-2"></i>
+      @if (!isOpen()) {
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+          1
+        </span>
+      }
+    </button>
+  </div>
+</div>

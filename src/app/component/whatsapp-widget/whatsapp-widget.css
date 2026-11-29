@@ -1,0 +1,36 @@
+.wa-container {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 1050;
+}
+
+.wa-panel {
+  width: 295px;
+  max-width: calc(100vw - 2rem);
+  animation: waPop 0.16s ease-out;
+}
+
+.wa-pill {
+  animation: waPulse 9s infinite;
+}
+
+@keyframes waPop {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes waPulse {
+  0%, 92%, 100% {
+    transform: translateY(0);
+  }
+  96% {
+    transform: translateY(-2px);
+  }
+}
