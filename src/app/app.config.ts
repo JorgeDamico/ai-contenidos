@@ -1,7 +1,8 @@
-import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
+import { ApplicationConfig, ErrorHandler, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { provideRouter, UrlSerializer, DefaultUrlSerializer, UrlTree, withInMemoryScrolling, withComponentInputBinding, withViewTransitions } from '@angular/router';
 import { routes } from './app.routes';
 import { provideClientHydration } from '@angular/platform-browser';
+import { ChunkErrorHandler } from './core/handlers/chunk-error.handler';
 
 export class TrailingSlashUrlSerializer extends DefaultUrlSerializer {
   override serialize(tree: UrlTree): string {
@@ -15,6 +16,7 @@ export class TrailingSlashUrlSerializer extends DefaultUrlSerializer {
 
 export const appConfig: ApplicationConfig = {
   providers: [
+    { provide: ErrorHandler, useClass: ChunkErrorHandler },
     provideBrowserGlobalErrorListeners(),
     provideRouter(
       routes, withViewTransitions(),
