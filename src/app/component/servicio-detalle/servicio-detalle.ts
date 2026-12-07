@@ -1,7 +1,9 @@
-import { Component, computed, inject, input } from '@angular/core';
+import { Component, computed, effect, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Meta, Title } from '@angular/platform-browser';
 import { SERVICIOS_DATA } from '../../models/servicios.data';
+import { SeoService } from '../../services/seo.service';
+import { environment } from '../../../environments/environment';
 
 @Component({
   selector: 'app-servicio-detalle',
@@ -63,16 +65,23 @@ import { SERVICIOS_DATA } from '../../models/servicios.data';
 })
 export class ServicioDetalleComponent {
   slug = input.required<string>();
-  
-  private title = inject(Title);
-  private meta = inject(Meta);
+
+  private seoService = inject(SeoService);
 
   servicio = computed(() => {
-    const found = SERVICIOS_DATA.find(item => item.slug === this.slug());
-    if (found) {
-      this.title.setTitle(`${found.titulo} | Nuestros Servicios`);
-      this.meta.updateTag({ name: 'description', content: found.resumen });
-    }
-    return found;
+    return SERVICIOS_DATA.find(item => item.slug === this.slug());
   });
+
+  constructor() {
+    effect(() => {
+      const found = this.servicio();
+      if (found) {
+        this.seoService.updateSeo(
+          `${found.titulo} | Nuestros Servicios`,
+          found.resumen,
+          `${environment.siteUrl}/services/${found.slug}/`
+        );
+      }
+    });
+  }
 }
