@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { RouterLink } from '@angular/router';
 import { SeoService } from '../../services/seo.service';
+import { environment } from '../../../environments/environment';
 
 @Component({
   standalone: true,
@@ -20,7 +21,7 @@ export class HomeComponent {
     this.seoService.updateSeo(
       'AI Contenidos | SEO y Marketing Digital',
       'Servicios SEO y contenidos optimizados para Google.',
-      'https://jorgedamico.github.io/ai-contenidos/'
+      `${environment.siteUrl}/`
     );
   }
 

@@ -107,21 +107,30 @@ export class SeoService {
 
   // Nuevo método auxiliar para asegurar la barra final '/'
   private normalizeUrl(url: string): string {
-    if (!url) return 'https://github.io';
+    if (!url) return `${environment.siteUrl}/`;
     return url.endsWith('/') ? url : `${url}/`;
   }
 
   private updateCanonical(url: string): void {
-    const link = this.document.querySelector(
+    let link = this.document.querySelector(
       '#canonical-link'
     ) as HTMLLinkElement | null;
 
-    if (link) {
-      link.setAttribute('href', url);
+    if (!link) {
+      link = this.document.querySelector(
+        'link[rel="canonical"]'
+      ) as HTMLLinkElement | null;
     }
+
+    if (!link) {
+      link = this.document.createElement('link');
+      link.setAttribute('rel', 'canonical');
+      link.setAttribute('id', 'canonical-link');
+      this.document.head.appendChild(link);
+    }
+
+    link.setAttribute('href', url);
   }
-
-
 
   updateArticleSchema(post: any, url: string, keywords?: string): void {
 

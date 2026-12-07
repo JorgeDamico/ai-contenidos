@@ -22,7 +22,7 @@ export class NotFoundComponent {
     this.seoService.updateSeo(
       '404 - Página no encontrada | AI Contenidos',
       'La página que buscas no existe o ha sido movida.',
-      'https://jorgedamico.github.io/ai-contenidos/404/'
+      'https://${environment.siteUrl}/404/'
     );
     this.meta.updateTag({ name: 'robots', content: 'noindex, nofollow' });
   }
