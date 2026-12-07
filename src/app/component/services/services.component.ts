@@ -2,6 +2,7 @@ import { Component, ElementRef, viewChild } from '@angular/core';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { SERVICIOS_DATA } from '../../models/servicios.data';
 import { SeoService } from '../../services/seo.service';
+import { environment } from '../../../environments/environment';
 
 @Component({
   selector: 'app-servicios',
@@ -23,7 +24,7 @@ export class ServiciosComponent {
     this.seoService.updateSeo(
       'Servicios de Redacción SEO y Posicionamiento | AI Contenidos',
       'Conoce nuestros servicios de SEO, optimización web y contenidos.',
-      'https://${environment.siteUrl}/services/'
+      `${environment.siteUrl}/services/`
     );
 
   }

@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { SeoService } from '../../services/seo.service';
 import { RouterLink } from '@angular/router';
 import { Meta } from '@angular/platform-browser';
+import { environment } from '../../../environments/environment';
 
 @Component({
   selector: 'app-not-found',
@@ -22,7 +23,7 @@ export class NotFoundComponent {
     this.seoService.updateSeo(
       '404 - Página no encontrada | AI Contenidos',
       'La página que buscas no existe o ha sido movida.',
-      'https://${environment.siteUrl}/404/'
+      `${environment.siteUrl}/404/`
     );
     this.meta.updateTag({ name: 'robots', content: 'noindex, nofollow' });
   }

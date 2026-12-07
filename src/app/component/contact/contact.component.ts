@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { SeoService } from '../../services/seo.service';
+import { environment } from '../../../environments/environment';
 
 @Component({
   selector: 'app-contact',
@@ -22,7 +23,7 @@ export class ContactComponent {
     this.seoService.updateSeo(
       'Contacto y Presupuesto de Contenidos SEO | AI Contenidos',
       'Contacta con AI Contenidos para mejorar el posicionamiento SEO y la visibilidad de tu sitio web.',
-      'https://${environment.siteUrl}/contact/'
+      `${environment.siteUrl}/contact/`
     );
 
   }
