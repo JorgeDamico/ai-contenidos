@@ -21,11 +21,7 @@ export class ServiciosComponent {
 
   ngOnInit(): void {
 
-    this.seoService.updateSeo(
-      'Servicios de Redacción SEO y Posicionamiento | AI Contenidos',
-      'Conoce nuestros servicios de SEO, optimización web y contenidos.',
-      `${environment.siteUrl}/services/`
-    );
+    
 
   }
 
