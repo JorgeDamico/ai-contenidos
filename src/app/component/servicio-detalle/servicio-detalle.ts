@@ -1,6 +1,5 @@
 import { Component, computed, effect, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { Meta, Title } from '@angular/platform-browser';
 import { SERVICIOS_DATA } from '../../models/servicios.data';
 import { SeoService } from '../../services/seo.service';
 import { environment } from '../../../environments/environment';
@@ -18,7 +17,7 @@ import { environment } from '../../../environments/environment';
             <span class="badge bg-primary bg-opacity-10 text-primary mb-2 px-3 py-2 rounded-pill">
               Detalle del servicio
             </span>
-            <h2 class="h2 fw-bold text-dark mb-3">{{ s.titulo }}</h2>
+            <h1 class="h2 fw-bold text-dark mb-3">{{ s.titulo }}</h1>
             <p class="lead text-secondary mb-4">{{ s.descripcionLarga }}</p>
             
             <h3 class="h6 fw-bold text-uppercase text-muted mb-3">¿Qué incluye?</h3>
