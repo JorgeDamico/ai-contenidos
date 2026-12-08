@@ -49,7 +49,7 @@ import { environment } from '../../../environments/environment';
               @if (s.blogSlug) {
                 <div class="border-top pt-3 mt-2">
                   <span class="d-block small text-muted mb-1">Lectura recomendada en el blog:</span>
-                  <a [routerLink]="['/blog', s.blogSlug]" class="small fw-semibold text-decoration-none text-info">
+                  <a [routerLink]="['/blog', s.blogSlug]" class="small fw-semibold text-decoration-none text-primary">
                     <i class="bi bi-journal-text me-1"></i> {{ s.blogTitulo }}
                   </a>
                 </div>

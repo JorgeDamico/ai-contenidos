@@ -47,16 +47,16 @@ li , .text2 {
 .card-post:hover, .btn-services:hover {
   transform: translateY(-3px);
   box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08) !important;
-  border-color: #0dcaf0 !important;
+  border-color: var(--bs-primary) !important;
 }
 
 .btn-contact {
-    background-color: #0dcaf0;
+    background-color: var(--bs-primary);
     color: #fff;
     border: none;
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .btn-contact:hover {
-    border: 2px solid #0bb5e5 !important;
+    border: 2px solid var(--bs-primary) !important;
 }

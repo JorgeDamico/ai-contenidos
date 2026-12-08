@@ -39,5 +39,5 @@
 }
 
 .servicio-activo .ver-mas-label {
-  color: var(--bs-info) !important;
+  color: var(--bs-secondary) !important;
 }
