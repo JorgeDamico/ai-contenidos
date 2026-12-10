@@ -24,3 +24,35 @@ body {
 ::view-transition-new(root) {
   animation-duration: 0.38s;
 }
+
+:root {
+  --brand-primary: #1e3a8a;     
+  --brand-primary-dark: #172554;  
+  --brand-accent: #0d9488;        
+  --brand-accent-hover: #0f766e; 
+
+  --brand-bg: #f8fafc;          
+  --brand-surface: #ffffff;       
+  --brand-ink: #0f172a;           
+  --brand-muted: #475569;         
+  --brand-border: #e2e8f0;        
+
+  --bs-primary: #1e3a8a;
+  --bs-primary-rgb: 30, 58, 138;
+  --bs-link-color: #0d9488;
+  --bs-link-hover-color: #0f766e;
+}
+
+body {
+  background-color: var(--brand-bg);
+  color: var(--brand-ink);
+}
+
+.btn-primary {
+  background-color: var(--brand-primary);
+  border-color: var(--brand-primary);
+}
+.btn-primary:hover, .btn-primary:focus {
+  background-color: var(--brand-primary-dark);
+  border-color: var(--brand-primary-dark);
+} 

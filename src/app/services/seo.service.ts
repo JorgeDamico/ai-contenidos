@@ -142,7 +142,8 @@ export class SeoService {
       keywords: post.keywords,
       author: {
         '@type': 'Person',
-        name: post.author
+        name: post.author,
+        url: `${environment.siteUrl}/`
       },
       publisher: {
         '@type': 'Organization',
