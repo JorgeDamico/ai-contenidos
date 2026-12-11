@@ -11,7 +11,7 @@
             </span>
             @if (post.datePublished) {
               <span class="text-muted small">
-                <i class="bi bi-calendar3 me-1"></i> {{ post.datePublished }}
+                <i class="bi bi-calendar3 me-1"></i> {{ post.datePublished | date:'dd/MM/yyyy' }}
               </span>
             }
           </div>

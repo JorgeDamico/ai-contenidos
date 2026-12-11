@@ -5,3 +5,10 @@
 .whatsapp-float:hover {
   transform: scale(1.1);
 }
+
+.app-sticky-header {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
