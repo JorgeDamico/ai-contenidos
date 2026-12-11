@@ -3,9 +3,9 @@ p {
 }
 
 .active-menu {
-  background-color: #0d6efd !important;
+  background-color: var(--brand-primary) !important;
   color: white !important;
-  border-color: #0d6efd !important;
+  border-color: var(--brand-primary) !important;
 }
 
 .active-menu i {
@@ -14,8 +14,8 @@ p {
 
 .post-link:hover {
   background-color: #e9ecef !important;
-  color: #0d6efd !important;
-  border-color: #0d6efd !important;
+  color: var(--brand-primary) !important;
+  border-color: var(--brand-primary) !important;
 }
 
 .scroll-fade-bottom {
