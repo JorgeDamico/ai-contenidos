@@ -5,13 +5,14 @@ import { SeoService } from '../../services/seo.service';
 import { environment } from '../../../environments/environment';
 import { Post } from '../../models/post.model';
 import { CommonModule } from '@angular/common';
+import { ShareButtons } from '../share-buttons/share-buttons';
 
 @Component({
   selector: 'app-post',
   standalone: true,
   templateUrl: './post.component.html',
   styleUrls: ['./post.component.css'],
-  imports: [CommonModule, RouterLink],
+  imports: [CommonModule, RouterLink, ShareButtons],
 })
 export class PostComponent {
 
