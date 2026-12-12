@@ -1,1 +1,0 @@
-import{B as b,f as A,m as BM}from"./main-WWVXXBBH.js";var i=class t{constructor(o){this.http=o}http;getPost(o){return this.http.get(`posts/${o}.json`)}getAllPosts(){return this.http.get(`posts/posts.json`)}static ɵfac=function(n){return new(n||t)(b(BM))};static ɵprov=A({token:t,factory:t.ɵfac,providedIn:`root`})};export{i as t};
