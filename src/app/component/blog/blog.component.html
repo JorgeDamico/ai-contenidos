@@ -1,6 +1,7 @@
 <div class="container-fluid">
   <div class="row">
     <div class="col-12 col-md-2 bg-light pt-3 border-end">
+      <!-- Móvil: desplegable compacto estilo portal -->
       <details [open]="mobileMenuOpen()" (toggle)="mobileMenuOpen.set($any($event.target).open)"
         class="d-md-none px-2 mb-3 border rounded-2 bg-white py-2">
         <summary class="small fw-semibold text-dark text-uppercase" style="cursor: pointer;">
@@ -8,33 +9,56 @@
         </summary>
 
         <div class="position-relative mt-2">
-          <div class="d-flex flex-column gap-1 overflow-y-auto pe-1 pb-4" style="max-height: 150px;">
+          <div class="d-flex flex-column overflow-y-auto pe-1 pb-4" style="max-height: 220px;">
             @for (post of postHead; track post.slug) {
-            <a [routerLink]="['/blog/', post.slug]" (click)="mobileMenuOpen.set(false)"
-              routerLinkActive="bg-primary bg-opacity-10 text-primary fw-semibold"
-              class="d-flex align-items-center gap-2 px-2 py-1 rounded-2 text-decoration-none text-dark small post-link">
-              <i class="bi bi-file-text text-secondary"></i>
-              <span class="text-truncate" [title]="post.title">{{ post.title }}</span>
-            </a>
+              <a [routerLink]="['/blog/', post.slug]" (click)="mobileMenuOpen.set(false)"
+                routerLinkActive="border-start border-3 border-primary bg-light fw-semibold"
+                class="d-flex align-items-center gap-2 py-2 px-2 border-bottom text-decoration-none text-dark post-card-item">
+                <img [src]="post.image" [alt]="post.title" width="48" height="48" loading="lazy"
+                  class="rounded-1 object-fit-cover flex-shrink-0 border" />
+                <div class="min-w-0 flex-grow-1">
+                  <div class="small lh-sm text-dark line-clamp-2">{{ post.title }}</div>
+                  @if (post.datePublished) {
+                    <div class="text-muted mt-1" style="font-size: 0.72rem;">
+                      {{ post.datePublished | date:'dd/MM/yyyy' }}
+                    </div>
+                  }
+                </div>
+              </a>
             }
           </div>
-
-          <!-- Degradado inferior para indicar que continúa la lista -->
           <div class="scroll-fade-bottom"></div>
         </div>
       </details>
 
-      <!-- En escritorio: lista directa -->
-      <div class="d-none d-md-flex flex-column gap-1">
-        @for (post of postHead; track post.slug) {
-        <a [routerLink]="['/blog/', post.slug]" routerLinkActive="bg-primary bg-opacity-10 text-primary fw-semibold"
-          class="d-flex align-items-center gap-2 px-2 py-1 rounded-2 text-decoration-none text-dark small post-link">
-          <i class="bi bi-file-text text-secondary"></i>
-          <span class="text-truncate" [title]="post.title">{{ post.title }}</span>
-        </a>
-        }
-      </div>
+      <!-- Escritorio: lista editorial con miniatura, fecha y scroll controlado -->
+      <aside class="d-none d-md-block position-sticky" style="top: 80px;" aria-label="Últimas notas">
+        <div class="small fw-semibold text-dark text-uppercase px-1 pb-2 mb-1 border-bottom">
+          Contenidos ({{ postHead.length }})
+        </div>
 
+        <div class="position-relative">
+          <div class="d-flex flex-column overflow-y-auto pe-1 pb-4" style="max-height: calc(100vh - 165px);">
+            @for (post of postHead; track post.slug) {
+              <a [routerLink]="['/blog/', post.slug]"
+                routerLinkActive="border-start border-3 border-primary bg-white fw-semibold"
+                class="d-flex align-items-center gap-2 py-2 px-2 border-bottom text-decoration-none text-dark post-card-item">
+                <img [src]="post.image" [alt]="post.title" width="52" height="52" loading="lazy"
+                  class="rounded-1 object-fit-cover flex-shrink-0 border" />
+                <div class="min-w-0 flex-grow-1">
+                  <div class="small lh-sm text-dark line-clamp-2">{{ post.title }}</div>
+                  @if (post.datePublished) {
+                    <div class="text-muted mt-1" style="font-size: 0.72rem;">
+                      {{ post.datePublished | date:'dd/MM/yyyy' }}
+                    </div>
+                  }
+                </div>
+              </a>
+            }
+          </div>
+          <div class="scroll-fade-bottom"></div>
+        </div>
+      </aside>
     </div>
 
     <div class="col-12 col-md-10 d-flex justify-content-center align-items-start pt-4">

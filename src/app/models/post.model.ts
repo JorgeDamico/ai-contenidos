@@ -10,5 +10,6 @@ export interface Post {
   keywords?: string;
   image: string;
   datePublished: string;
+  dateModified: string;
   category: string;
 }

@@ -3,4 +3,6 @@ export class PostHead {
     title!: string;
     description!: string;
     image!: string;
+    datePublished!: string;
+    dateModified!: string;
 }
