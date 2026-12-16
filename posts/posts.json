@@ -1,38 +1,50 @@
 [
   {
     "slug": "que-es-seo",
-    "title": "¿Qué es el SEO?",
-    "description": "Descubre qué es el SEO y cómo atraer tráfico orgánico y clientes.",
-    "image": "/images/que-es-seo.webp"
+    "title": "¿Qué es el SEO y cómo funciona?",
+    "description": "Descubre qué es el SEO, cómo funciona el posicionamiento orgánico en Google, sus pilares clave y los pasos para atraer visitas de calidad.",
+    "image": "/images/que-es-seo.webp",
+    "datePublished": "2026-11-24T09:00:00-03:00",
+    "dateModified": "2026-12-16T14:48:00-03:00"
   },
   {
     "slug": "contenido",
-    "title": "Contenido de calidad",
-    "description": "El motor que impulsa el posicionamiento y la conversión.",
-    "image": "/images/contenido.webp"
+    "title": "Contenido de calidad: guía para posicionar",
+    "description": "Aprende cómo crear contenido de calidad para SEO que responda a la intención de búsqueda, mejore la retención y aumente tus conversiones.",
+    "image": "/images/contenido.webp",
+    "datePublished": "2026-11-10T09:00:00-03:00",
+    "dateModified": "2026-12-12T14:48:00-03:00"
   },
   {
     "slug": "checklist-antes-de-publicar",
-    "title": "Checklist antes de publicar",
+    "title": "Checklist SEO antes de publicar un artículo",
     "description": "Una guía completa para asegurar la calidad de tu contenido antes de lanzarlo.",
-    "image": "/images/checklist-antes-de-publicar.webp"
+    "image": "/images/checklist-antes-de-publicar.webp",
+    "datePublished": "2026-11-24T09:00:00-03:00",
+    "dateModified": "2026-12-16T14:48:00-03:00"
   },
   {
     "slug": "como-hacer-keyword-research",
     "title": "Cómo elegir palabras clave que realmente convierten",
     "description": "Descubre cómo mapear la intención de búsqueda, analizar a tu competencia y crear clusters temáticos para atraer clientes potenciales.",
-    "image": "/images/como-hacer-keyword-research.webp"
+    "image": "/images/como-hacer-keyword-research.webp",
+    "datePublished": "2026-11-18T09:00:00-03:00",
+    "dateModified": "2026-12-16T14:48:00-03:00"
   },
   {
     "slug": "guia-auditoria-contenidos",
     "title": "Pasos clave para auditar el contenido de tu web",
     "description": "Aprende a evaluar el rendimiento de tus páginas, detectar caídas de tráfico y crear un plan de mejora SEO paso a paso.",
-    "image": "/images/guia-auditoria-contenidos.webp"
+    "image": "/images/guia-auditoria-contenidos.webp",
+    "datePublished": "2026-11-27T09:00:00-03:00",
+    "dateModified": "2026-12-16T14:48:00-03:00"
   },
   {
     "slug": "importancia-velocidad-web",
     "title": "Cómo la arquitectura web impacta en tus ventas",
     "description": "Descubre por qué un diseño rápido, responsivo y bien estructurado mejora tu posicionamiento en Google y multiplica tus conversiones.",
-    "image": "/images/importancia-velocidad-web.webp"
+    "image": "/images/importancia-velocidad-web.webp",
+    "datePublished": "2026-11-24T09:00:00-03:00",
+    "dateModified": "2026-11-24T14:48:00-03:00"
   }
 ]
