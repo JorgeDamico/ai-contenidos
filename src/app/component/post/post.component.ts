@@ -1,10 +1,10 @@
-import { Component, ChangeDetectorRef } from '@angular/core';
+import { DOCUMENT, CommonModule } from '@angular/common';
+import { ChangeDetectorRef, Component, inject, OnDestroy, OnInit } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { PostService } from '../../services/post.service';
 import { SeoService } from '../../services/seo.service';
 import { environment } from '../../../environments/environment';
 import { Post } from '../../models/post.model';
-import { CommonModule } from '@angular/common';
 import { ShareButtons } from '../share-buttons/share-buttons';
 
 @Component({
@@ -14,9 +14,10 @@ import { ShareButtons } from '../share-buttons/share-buttons';
   styleUrls: ['./post.component.css'],
   imports: [CommonModule, RouterLink, ShareButtons],
 })
-export class PostComponent {
+export class PostComponent implements OnInit, OnDestroy {
 
   post!: Post;
+  private readonly document = inject(DOCUMENT);
 
   constructor(
     private route: ActivatedRoute,
@@ -39,6 +40,7 @@ export class PostComponent {
         .subscribe((data: any) => {
 
           this.post = data;
+          this.setMarkdownAlternateLink(data.slug);
 
           this.cdr.detectChanges();
           const postKeywords = data.keywords || 'AI Contenidos, blog, tecnologia';
@@ -48,19 +50,45 @@ export class PostComponent {
           this.seoService.updateSeo(
             `${data.title} | AI Contenidos`,
             data.description,
-            postUrl,                                   
+            postUrl,
             `${environment.siteUrl}/images/${data.slug}.webp`,
-            postKeywords
+            postKeywords,
+            'article'
           );
-          
+
           this.seoService.updateArticleSchema(
             data,
-            postUrl                                        
+            postUrl
           );
 
         });
 
     });
 
+  }
+
+  private setMarkdownAlternateLink(slug: string): void {
+    const selector = 'link[rel="alternate"][type="text/markdown"]';
+    let link = this.document.querySelector<HTMLLinkElement>(selector);
+
+    if (!link) {
+      link = this.document.createElement('link');
+      link.setAttribute('rel', 'alternate');
+      link.setAttribute('type', 'text/markdown');
+      this.document.head.appendChild(link);
+    }
+
+    const baseUrl = environment.siteUrl.replace(/\/+$/, '');
+    link.setAttribute('href', `${baseUrl}/blog/${slug}.md`);
+  }
+
+  private removeMarkdownAlternateLink(): void {
+    const link = this.document.querySelector('link[rel="alternate"][type="text/markdown"]');
+    link?.remove();
+  }
+
+  ngOnDestroy(): void {
+    this.removeMarkdownAlternateLink();
+    this.document.getElementById('article-schema')?.remove();
   }
 }

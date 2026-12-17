@@ -8,9 +8,10 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:ai-contenidos": "node dist/ai-contenidos/server/server.mjs",
-    "build:github": "ng build --configuration production --base-href=/ && type nul > dist/ai-contenidos/browser/.nojekyll",
+    "build:github": "npm run generate:llms && ng build --configuration production --base-href=/ && type nul > dist/ai-contenidos/browser/.nojekyll",
     "deploy": "npm run build:github && npx angular-cli-ghpages --dir=dist/ai-contenidos/browser",
-    "build:prod": "ng build"
+    "build:prod": "ng build",
+    "generate:llms": "node scripts/generate-llms.mjs"
   },
   "private": true,
   "packageManager": "npm@10.9.9",

@@ -1,18 +1,6 @@
-import {
-  Injectable,
-  Inject,
-  PLATFORM_ID
-} from '@angular/core';
-
-import {
-  DOCUMENT,
-  isPlatformBrowser
-} from '@angular/common';
-
-import {
-  Meta,
-  Title
-} from '@angular/platform-browser';
+import { Injectable, Inject, PLATFORM_ID } from '@angular/core';
+import { DOCUMENT } from '@angular/common';
+import { Meta, Title } from '@angular/platform-browser';
 import { environment } from '../../environments/environment';
 
 @Injectable({
@@ -32,9 +20,9 @@ export class SeoService {
     description: string,
     url: string,
     image?: string,
-    keywords?: string
+    keywords?: string,
+    ogType: 'website' | 'article' = 'website'
   ): void {
-    // 1. Normalizamos la URL para asegurar que termine con '/' y evite redirecciones 301 en GitHub Pages
     const normalizedUrl = this.normalizeUrl(url);
 
     this.title.setTitle(title);
@@ -56,7 +44,7 @@ export class SeoService {
 
     this.meta.updateTag({
       property: 'og:type',
-      content: 'article'
+      content: ogType
     });
 
     this.meta.updateTag({
@@ -105,10 +93,11 @@ export class SeoService {
     this.updateCanonical(normalizedUrl);
   }
 
-  // Nuevo método auxiliar para asegurar la barra final '/'
   private normalizeUrl(url: string): string {
-    if (!url) return `${environment.siteUrl}/`;
-    return url.endsWith('/') ? url : `${url}/`;
+    const cleanBase = environment.siteUrl.replace(/\/+$/, '');
+    if (!url) return `${cleanBase}/`;
+    const cleanUrl = url.replace(/\/+$/, '');
+    return `${cleanUrl}/`;
   }
 
   private updateCanonical(url: string): void {
@@ -133,6 +122,8 @@ export class SeoService {
   }
 
   updateArticleSchema(post: any, url: string, keywords?: string): void {
+    const cleanBase = environment.siteUrl.replace(/\/+$/, '');
+    const cleanImage = post.image?.startsWith('/') ? post.image : `/${post.image ?? ''}`;
 
     const schema = {
       '@context': 'https://schema.org',
@@ -143,24 +134,23 @@ export class SeoService {
       author: {
         '@type': 'Person',
         name: post.author,
-        url: `${environment.siteUrl}/`
+        url: `${cleanBase}/`
       },
       publisher: {
         '@type': 'Organization',
         name: 'AI Contenidos',
         logo: {
           '@type': 'ImageObject',
-          url: `${environment.siteUrl}/logo.png`
+          url: `${cleanBase}/logo.png`
         }
       },
       datePublished: post.datePublished,
       dateModified: post.dateModified,
-      image: `${environment.siteUrl}${post.image}`,
+      image: `${cleanBase}${cleanImage}`,
       mainEntityOfPage: {
         '@type': 'WebPage',
         '@id': url
       }
-
     };
 
     if (keywords) {
@@ -172,19 +162,12 @@ export class SeoService {
     ) as HTMLScriptElement | null;
 
     if (!script) {
-
       script = this.document.createElement('script');
-
       script.type = 'application/ld+json';
-
       script.id = 'article-schema';
-
       this.document.head.appendChild(script);
-
     }
 
     script.text = JSON.stringify(schema);
-
   }
-
 }

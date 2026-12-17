@@ -42,3 +42,7 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Archivos generados automáticamente para LLMs
+/public/llms.txt
+/public/blog/*.md
