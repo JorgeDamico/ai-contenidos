@@ -1,0 +1,15 @@
+# AI Contenidos y SEO
+
+> Consultoría de SEO, contenidos optimizados para IA (AEO/GEO) y desarrollo web a medida.
+
+## Servicios
+- [Desarrollo web y sistemas](https://aicontenidosyseo.com/services/desarrollo-web-y-sistemas/)
+- [Contacto](https://aicontenidosyseo.com/contact/)
+
+## Artículos del Blog (Markdown)
+- [Checklist SEO antes de publicar un artículo](https://aicontenidosyseo.com/blog/checklist-antes-de-publicar.md): Repasa esta checklist SEO paso a paso antes de publicar un artículo: verifica encabezados, metadatos, imágenes WebP, enlazado interno y experiencia móvil.
+- [Cómo hacer keyword research que sí convierte](https://aicontenidosyseo.com/blog/como-hacer-keyword-research.md): Aprende cómo hacer keyword research mapeando la intención de búsqueda, detectando brechas de competencia y creando clusters temáticos que atraen clientes.
+- [Contenido de calidad: guía para posicionar](https://aicontenidosyseo.com/blog/contenido.md): Aprende cómo crear contenido de calidad para SEO que responda a la intención de búsqueda, mejore la retención y aumente tus conversiones.
+- [Pasos clave para auditar el contenido de tu web](https://aicontenidosyseo.com/blog/guia-auditoria-contenidos.md): Aprende los pasos clave para auditar el contenido de tu web, detectar caídas de tráfico, corregir canibalizaciones y mejorar tu SEO y visibilidad en IA.
+- [Arquitectura y velocidad web: impacto en ventas](https://aicontenidosyseo.com/blog/importancia-velocidad-web.md): Descubre cómo una arquitectura web rápida, responsiva y bien estructurada mejora tus Core Web Vitals, escala posiciones en Google y multiplica tus ventas.
+- [¿Qué es el SEO y cómo funciona?](https://aicontenidosyseo.com/blog/que-es-seo.md): Descubre qué es el SEO, cómo funciona el posicionamiento orgánico en Google, sus pilares clave y los pasos para atraer visitas de calidad.
