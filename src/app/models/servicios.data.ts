@@ -17,14 +17,14 @@ export const SERVICIOS_DATA: Servicio[] = [
   {
     slug: 'desarrollo-web-y-sistemas',
     titulo: 'Desarrollo web y sistemas',
-    resumen: 'Diseño, rediseño web y sistemas informáticos a medida para potenciar tu negocio.',
+    resumen: 'Diseño, rediseño web y sistemas informáticos a medida para potenciar su negocio.',
     icono: 'bi-code-slash',
     colorTema: 'primary',
     bgLight: false,
-    descripcionLarga: 'Creamos plataformas web rápidas, modernas y escalables, así como sistemas de gestión internos adaptados a los procesos reales de tu empresa.',
+    descripcionLarga: 'Creamos plataformas web rápidas, modernas y escalables, así como sistemas de gestión internos adaptados a los procesos reales de su empresa.',
     beneficios: ['Diseño responsivo y centrado en conversión', 'Arquitectura moderna y carga ultrarrápida', 'Integración con APIs y bases de datos a medida'],
     blogSlug: 'importancia-velocidad-web',
-    blogTitulo: 'Cómo la arquitectura web impacta en tus ventas'
+    blogTitulo: 'Cómo la arquitectura web impacta en sus ventas'
   },
   {
     slug: 'auditoria-de-contenido',
@@ -33,10 +33,10 @@ export const SERVICIOS_DATA: Servicio[] = [
     icono: 'bi-check2-square',
     colorTema: 'primary',
     bgLight: true,
-    descripcionLarga: 'Evaluamos cada página de tu sitio web para identificar contenido desactualizado, canibalización de palabras clave y brechas frente a tu competencia.',
+    descripcionLarga: 'Evaluamos cada página de su sitio web para identificar contenido desactualizado, canibalización de palabras clave y brechas frente a su competencia.',
     beneficios: ['Inventario completo de URLs y rendimiento', 'Detección de páginas con caída de tráfico', 'Plan de acción priorizado por impacto'],
     blogSlug: 'guia-auditoria-contenidos',
-    blogTitulo: 'Pasos clave para auditar el contenido de tu web'
+    blogTitulo: 'Pasos clave para auditar el contenido de su web'
   },
   {
     slug: 'investigacion-palabras-clave',
@@ -45,7 +45,7 @@ export const SERVICIOS_DATA: Servicio[] = [
     icono: 'bi-search',
     colorTema: 'info',
     bgLight: false,
-    descripcionLarga: 'Descubrimos exactamente qué buscan tus clientes potenciales, analizando intención de búsqueda, volumen y dificultad para posicionar.',
+    descripcionLarga: 'Descubrimos exactamente qué buscan sus clientes potenciales, analizando intención de búsqueda, volumen y dificultad para posicionar.',
     beneficios: ['Mapeo de intención de búsqueda (informativa y transaccional)', 'Análisis de brechas frente a competidores directos', 'Clusters temáticos listos para redactar'],
     blogSlug: 'como-hacer-keyword-research',
     blogTitulo: 'Cómo elegir palabras clave que realmente convierten'
@@ -70,7 +70,7 @@ export const SERVICIOS_DATA: Servicio[] = [
     colorTema: 'primary',
     bgLight: false,
     descripcionLarga: 'Escribimos artículos, páginas de venta y guías técnicas que responden a las dudas del usuario mientras cumplen con los estándares de calidad de Google.',
-    beneficios: ['Copywriting persuasivo enfocado en retención', 'Redacción 100% original y verificada', 'Tono adaptado a la identidad de tu marca'],
+    beneficios: ['Copywriting persuasivo enfocado en retención', 'Redacción 100% original y verificada', 'Tono adaptado a la identidad de su marca'],
     blogSlug: 'contenido',
     blogTitulo: 'Contenido de calidad'
   },
@@ -82,7 +82,7 @@ export const SERVICIOS_DATA: Servicio[] = [
     icono: 'bi-gear-wide-connected',
     colorTema: 'primary',
     bgLight: true,
-    descripcionLarga: 'Resolvemos cuellos de botella técnicos para asegurar que los motores de búsqueda rastreen, interpreten e indexen tu sitio sin fricciones.',
+    descripcionLarga: 'Resolvemos cuellos de botella técnicos para asegurar que los motores de búsqueda rastreen, interpreten e indexen su sitio sin fricciones.',
     beneficios: ['Optimización de Core Web Vitals y rendimiento', 'Configuración de Sitemaps, Robots.txt y datos estructurados', 'Corrección de errores 404, redirecciones y rastreo'],
     blogSlug: 'que-es-seo',
     blogTitulo: '¿Qué es el SEO?'

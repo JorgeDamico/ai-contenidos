@@ -35,7 +35,7 @@ import { environment } from '../../../environments/environment';
             <div class="bg-white p-4 rounded-4 border shadow-sm">
               <h4 class="h5 fw-bold text-dark mb-2">¿Empezamos con este proyecto?</h4>
               <p class="small text-secondary mb-4">
-                Cuéntanos sobre tu sitio y armamos una propuesta a medida.
+                Cuéntenos sobre su sitio y armamos una propuesta a medida.
               </p>
               
               <!-- Enlace a Contacto preseleccionando el servicio -->
