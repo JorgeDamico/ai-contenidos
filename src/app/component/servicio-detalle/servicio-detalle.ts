@@ -39,8 +39,7 @@ import { environment } from '../../../environments/environment';
               </p>
               
               <!-- Enlace a Contacto preseleccionando el servicio -->
-              <a [routerLink]="['/contact/']" 
-                 [queryParams]="{ servicio: s.slug }"
+              <a [attr.href]="'/contact/?servicio=' + s.slug"
                  class="btn btn-primary w-100 fw-semibold py-2 mb-3">
                 Solicitar presupuesto <i class="bi bi-arrow-right ms-1"></i>
               </a>

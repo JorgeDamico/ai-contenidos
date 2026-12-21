@@ -6,11 +6,19 @@ import { ChunkErrorHandler } from './core/handlers/chunk-error.handler';
 
 export class TrailingSlashUrlSerializer extends DefaultUrlSerializer {
   override serialize(tree: UrlTree): string {
-    const path = super.serialize(tree);
-    if (path === '/' || path.includes('?') || path.includes('#')) {
-      return path;
+    const serialized = super.serialize(tree);
+    if (serialized === '/') {
+      return serialized;
     }
-    return path.endsWith('/') ? path : `${path}/`;
+
+    const match = serialized.match(/^([^?#]*)(.*)$/);
+    if (!match) {
+      return serialized;
+    }
+
+    const [, rawPath, suffix] = match;
+    const normalizedPath = rawPath.endsWith('/') ? rawPath : `${rawPath}/`;
+    return `${normalizedPath}${suffix}`;
   }
 }
 
