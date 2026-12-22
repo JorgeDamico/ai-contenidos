@@ -32,7 +32,8 @@ export const serverRoutes: ServerRoute[] = [
         { slug: 'checklist-antes-de-publicar' },
         { slug: 'como-hacer-keyword-research' },
         { slug: 'guia-auditoria-contenidos' },
-        { slug: 'importancia-velocidad-web' }
+        { slug: 'importancia-velocidad-web' },
+        { slug: 'migrar-web-sin-perder-seo' },
       ];
     }
   },
