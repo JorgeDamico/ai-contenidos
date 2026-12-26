@@ -4,7 +4,7 @@
 
 - URL: https://aicontenidosyseo.com/blog/que-es-seo/
 - Publicado: 2026-11-24T09:00:00-03:00
-- Actualizado: 2026-12-11T11:06:00-03:00
+- Actualizado: 2026-12-25T22:05:00-03:00
 - Categoría: Guía & Estrategia SEO
 
 El **SEO (Search Engine Optimization)** es el conjunto de técnicas que mejoran la visibilidad orgánica de un sitio web en Google. Optimiza el contenido, la estructura y el rendimiento técnico. Así podés atraer visitas relevantes sin pagar por cada clic.
@@ -33,7 +33,7 @@ Incluye definir la intención mediante un [keyword research bien estructurado](h
 
 Asegura que el sitio se pueda rastrear, renderizar e indexar sin trabas. Cuida la base técnica de toda la web.
 
-Incluye velocidad de carga, diseño adaptable al móvil, etiquetas canónicas (`rel="canonical"`), sitemaps XML, URLs limpias y datos estructurados en JSON-LD.
+Incluye velocidad de carga, diseño adaptable al móvil, etiquetas canónicas (`rel="canonical"`), sitemaps XML, URLs limpias y datos estructurados en JSON-LD. También es clave al rediseñar o cambiar de dominio, donde conviene seguir un protocolo para [migrar una web sin perder posicionamiento SEO](https://aicontenidosyseo.com/blog/migrar-web-sin-perder-seo/).
 
 ### 3. SEO Off-Page y Autoridad
 

@@ -4,7 +4,7 @@
 
 - URL: https://aicontenidosyseo.com/blog/guia-auditoria-contenidos/
 - Publicado: 2026-11-27T09:00:00-03:00
-- Actualizado: 2026-12-16T14:48:00-03:00
+- Actualizado: 2026-12-25T22:01:00-03:00
 - Categoría: Guía & Estrategia SEO
 
 Seguir una serie de **pasos clave para auditar el contenido de tu web** te permite detectar qué páginas impulsan tu crecimiento y cuáles frenan tu visibilidad. Con el tiempo, cualquier sitio acumula artículos desactualizados, URLs sin tráfico o temas repetidos que debilitan su rendimiento.
@@ -19,7 +19,7 @@ Conviene realizar esta revisión en cuatro momentos concretos:
 
 - **Cada 6 meses de forma preventiva:** Mantiene actualizado el blog y evita que artículos antiguos pierdan posiciones frente a competidores recientes.
 - **Ante una caída sostenida de impresiones o clics:** Ayuda a identificar si el descenso afecta a todo el dominio o a un grupo puntual de páginas.
-- **Antes de rediseñar o migrar el sitio:** Permite decidir qué URLs conservar, cuáles mejorar y cuáles redirigir con códigos 301.
+- **Antes de rediseñar o migrar el sitio:** Permite decidir qué URLs conservar, cuáles mejorar y cuáles redirigir con códigos 301. Si estás por dar ese paso, apoyate en esta guía para [migrar una web sin perder posicionamiento SEO](https://aicontenidosyseo.com/blog/migrar-web-sin-perder-seo/).
 - **Cuando el sitio supera las 20 o 30 publicaciones:** Previene que las nuevas notas compitan contra contenidos publicados meses atrás.
 
 ## Los 5 pasos clave para auditar el contenido de tu web
@@ -64,7 +64,7 @@ Una auditoría pierde valor si queda guardada en una planilla. Clasificá cada U
 
 - **Mantener:** Páginas en el Top 10 con tráfico estable y buena conversión. Solo requieren monitoreo periódico.
 - **Optimizar y ampliar:** Notas ubicadas entre las posiciones 11 y 30 con buenas impresiones. Son las de mayor retorno inmediato al mejorar encabezados, profundidad y enlaces internos.
-- **Fusionar y redirigir (301):** Artículos duplicados o canibalizados que conviene combinar en una sola pieza completa.
+- **Fusionar y redirigir (301):** Artículos duplicados o canibalizados que conviene combinar en una sola pieza completa, aplicando [redirecciones 301 limpias sin perder tráfico](https://aicontenidosyseo.com/blog/migrar-web-sin-perder-seo/).
 - **Actualizar o desindexar:** Contenidos obsoletos sin tráfico ni enlaces externos que no aportan valor ni tienen potencial de búsqueda.
 
 ## Errores frecuentes al auditar contenidos
