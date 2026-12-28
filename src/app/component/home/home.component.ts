@@ -1,5 +1,4 @@
-import { Component } from '@angular/core';
-import { Meta, Title } from '@angular/platform-browser';
+import { Component, OnInit } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { SeoService } from '../../services/seo.service';
 import { environment } from '../../../environments/environment';
@@ -11,17 +10,19 @@ import { environment } from '../../../environments/environment';
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.css']
 })
-export class HomeComponent {
+export class HomeComponent implements OnInit {
 
   constructor(
     private seoService: SeoService
   ) {}
 
-  ngOnInit() {
+  ngOnInit(): void {
+    this.seoService.removeArticleSchema();
     this.seoService.updateSeo(
       'AI Contenidos | SEO y Marketing Digital',
       'Servicios SEO y contenidos optimizados para Google.',
-      `${environment.siteUrl}/`
+      `${environment.siteUrl}/`,
+      `${environment.siteUrl}/images/og-home.png`
     );
   }
 

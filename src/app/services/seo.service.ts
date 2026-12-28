@@ -1,4 +1,4 @@
-import { Injectable, Inject, PLATFORM_ID } from '@angular/core';
+import { Injectable, Inject } from '@angular/core';
 import { DOCUMENT } from '@angular/common';
 import { Meta, Title } from '@angular/platform-browser';
 import { environment } from '../../environments/environment';
@@ -11,9 +11,8 @@ export class SeoService {
   constructor(
     private title: Title,
     private meta: Meta,
-    @Inject(DOCUMENT) private document: Document,
-    @Inject(PLATFORM_ID) private platformId: object
-  ) { }
+    @Inject(DOCUMENT) private document: Document
+  ) {}
 
   updateSeo(
     title: string,
@@ -23,66 +22,41 @@ export class SeoService {
     keywords?: string,
     ogType: 'website' | 'article' = 'website'
   ): void {
-    const normalizedUrl = this.normalizeUrl(url);
+    const cleanBase = environment.siteUrl.replace(/\/+$/, '');
+    const normalizedUrl = this.normalizeUrl(url, cleanBase);
+    const normalizedImage = this.normalizeImageUrl(
+      image || `${cleanBase}/images/og-home.jpg`,
+      cleanBase
+    );
 
     this.title.setTitle(title);
 
-    this.meta.updateTag({
-      name: 'description',
-      content: description
-    });
+    this.meta.updateTag({ name: 'description', content: description });
 
-    this.meta.updateTag({
-      property: 'og:title',
-      content: title
-    });
+    // Open Graph (WhatsApp, LinkedIn, Facebook)
+    this.meta.updateTag({ property: 'og:site_name', content: 'AI Contenidos y SEO' });
+    this.meta.updateTag({ property: 'og:locale', content: 'es_AR' });
+    this.meta.updateTag({ property: 'og:title', content: title });
+    this.meta.updateTag({ property: 'og:description', content: description });
+    this.meta.updateTag({ property: 'og:type', content: ogType });
+    this.meta.updateTag({ property: 'og:url', content: normalizedUrl });
+    this.meta.updateTag({ property: 'og:image', content: normalizedImage });
+    this.meta.updateTag({ property: 'og:image:secure_url', content: normalizedImage });
+    this.meta.updateTag({ property: 'og:image:width', content: '1200' });
+    this.meta.updateTag({ property: 'og:image:height', content: '630' });
 
-    this.meta.updateTag({
-      property: 'og:description',
-      content: description
-    });
-
-    this.meta.updateTag({
-      property: 'og:type',
-      content: ogType
-    });
-
-    this.meta.updateTag({
-      property: 'og:url',
-      content: normalizedUrl
-    });
-
-    if (image) {
-      this.meta.updateTag({
-        property: 'og:image',
-        content: image
-      });
-
-      this.meta.updateTag({
-        name: 'twitter:image',
-        content: image
-      });
+    const mimeType = this.getImageMimeType(normalizedImage);
+    if (mimeType) {
+      this.meta.updateTag({ property: 'og:image:type', content: mimeType });
     }
 
-    this.meta.updateTag({
-      name: 'twitter:card',
-      content: 'summary_large_image'
-    });
+    // Twitter / X
+    this.meta.updateTag({ name: 'twitter:card', content: 'summary_large_image' });
+    this.meta.updateTag({ name: 'twitter:title', content: title });
+    this.meta.updateTag({ name: 'twitter:description', content: description });
+    this.meta.updateTag({ name: 'twitter:image', content: normalizedImage });
 
-    this.meta.updateTag({
-      name: 'twitter:title',
-      content: title
-    });
-
-    this.meta.updateTag({
-      name: 'twitter:description',
-      content: description
-    });
-
-    this.meta.updateTag({
-      name: 'robots',
-      content: 'index,follow'
-    });
+    this.meta.updateTag({ name: 'robots', content: 'index,follow' });
 
     if (keywords) {
       this.meta.updateTag({ name: 'keywords', content: keywords });
@@ -93,11 +67,27 @@ export class SeoService {
     this.updateCanonical(normalizedUrl);
   }
 
-  private normalizeUrl(url: string): string {
-    const cleanBase = environment.siteUrl.replace(/\/+$/, '');
+  private normalizeUrl(url: string, cleanBase: string): string {
     if (!url) return `${cleanBase}/`;
     const cleanUrl = url.replace(/\/+$/, '');
     return `${cleanUrl}/`;
+  }
+
+  private normalizeImageUrl(image: string, cleanBase: string): string {
+    const trimmed = image.trim();
+    if (/^https?:\/\//i.test(trimmed)) {
+      return trimmed.replace(/^http:\/\//i, 'https://');
+    }
+    const cleanPath = trimmed.replace(/^\/+/, '');
+    return `${cleanBase}/${cleanPath}`;
+  }
+
+  private getImageMimeType(url: string): string | null {
+    const clean = url.split('?')[0].toLowerCase();
+    if (clean.endsWith('.jpg') || clean.endsWith('.jpeg')) return 'image/jpeg';
+    if (clean.endsWith('.png')) return 'image/png';
+    if (clean.endsWith('.webp')) return 'image/webp';
+    return null;
   }
 
   private updateCanonical(url: string): void {
@@ -123,14 +113,17 @@ export class SeoService {
 
   updateArticleSchema(post: any, url: string, keywords?: string): void {
     const cleanBase = environment.siteUrl.replace(/\/+$/, '');
-    const cleanImage = post.image?.startsWith('/') ? post.image : `/${post.image ?? ''}`;
+    const normalizedUrl = this.normalizeUrl(url, cleanBase);
+    const normalizedImage = this.normalizeImageUrl(
+      post?.image || `${cleanBase}/images/og-home.jpg`,
+      cleanBase
+    );
 
-    const schema = {
+    const schema: Record<string, any> = {
       '@context': 'https://schema.org',
       '@type': 'Article',
       headline: post.title,
       description: post.description,
-      keywords: post.keywords,
       author: {
         '@type': 'Person',
         name: post.author,
@@ -138,7 +131,7 @@ export class SeoService {
       },
       publisher: {
         '@type': 'Organization',
-        name: 'AI Contenidos',
+        name: 'AI Contenidos y SEO',
         logo: {
           '@type': 'ImageObject',
           url: `${cleanBase}/logo.png`
@@ -146,15 +139,16 @@ export class SeoService {
       },
       datePublished: post.datePublished,
       dateModified: post.dateModified,
-      image: `${cleanBase}${cleanImage}`,
+      image: normalizedImage,
       mainEntityOfPage: {
         '@type': 'WebPage',
-        '@id': url
+        '@id': normalizedUrl
       }
     };
 
-    if (keywords) {
-      schema.keywords = keywords;
+    const finalKeywords = keywords || post.keywords;
+    if (finalKeywords) {
+      schema['keywords'] = finalKeywords;
     }
 
     let script = this.document.getElementById(
@@ -169,5 +163,12 @@ export class SeoService {
     }
 
     script.text = JSON.stringify(schema);
+  }
+
+  removeArticleSchema(): void {
+    const script = this.document.getElementById('article-schema');
+    if (script) {
+      script.remove();
+    }
   }
 }
