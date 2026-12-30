@@ -73,14 +73,8 @@ Una migración bien ejecutada no solo evita caídas: también te permite limpiar
 
 ## Preguntas frecuentes sobre migraciones web SEO
 
-### ¿Cuánto tiempo se tarda en recuperar el tráfico tras una migración?
+¿Cuánto tiempo se tarda en recuperar el tráfico tras una migración?Si las redirecciones 301 y el contenido están bien resueltos, la estabilización suele darse en pocas semanas. En cambios de dominio grandes puede llevar entre 2 y 3 meses consolidar todas las señales.
 
-Si las redirecciones 301 y el contenido están bien resueltos, la estabilización suele darse en pocas semanas. En cambios de dominio grandes puede llevar entre 2 y 3 meses consolidar todas las señales.
+¿Cuánto tiempo hay que mantener activas las redirecciones 301?Conviene mantenerlas activas al menos durante un año completo. Lo ideal es conservarlas de forma indefinida para no perder enlaces externos históricos ni visitas de marcadores.
 
-### ¿Cuánto tiempo hay que mantener activas las redirecciones 301?
-
-Conviene mantenerlas activas al menos durante un año completo. Lo ideal es conservarlas de forma indefinida para no perder enlaces externos históricos ni visitas de marcadores.
-
-### ¿Conviene aprovechar la migración para reescribir todo el contenido?
-
-No siempre. Cuando se combinan cambio de dominio, cambio de URLs y reescritura total al mismo tiempo, resulta mucho más difícil detectar qué provocó una eventual caída de posiciones.
+¿Conviene aprovechar la migración para reescribir todo el contenido?No siempre. Cuando se combinan cambio de dominio, cambio de URLs y reescritura total al mismo tiempo, resulta mucho más difícil detectar qué provocó una eventual caída de posiciones.

@@ -89,14 +89,8 @@ Además, conviene vincular el tráfico orgánico con objetivos reales de negocio
 
 ## Preguntas frecuentes sobre SEO
 
-### ¿Cuánto tiempo tarda en dar resultados el SEO?
+¿Cuánto tiempo tarda en dar resultados el SEO?Las primeras impresiones pueden verse en pocas semanas. Los resultados estables suelen consolidarse entre 3 y 6 meses, según competencia y constancia.
 
-Las primeras impresiones pueden verse en pocas semanas. Los resultados estables suelen consolidarse entre 3 y 6 meses, según competencia y constancia.
+¿El SEO es completamente gratis?No pagás por cada clic orgánico. Sí requiere tiempo, criterio técnico, buen contenido y seguimiento continuo.
 
-### ¿El SEO es completamente gratis?
-
-No pagás por cada clic orgánico. Sí requiere tiempo, criterio técnico, buen contenido y seguimiento continuo.
-
-### ¿Qué es más importante: el contenido o el SEO técnico?
-
-Ambos son necesarios y cumplen roles distintos. El SEO técnico permite acceder e indexar; el contenido responde y convence al usuario.
+¿Qué es más importante: el contenido o el SEO técnico?Ambos son necesarios y cumplen roles distintos. El SEO técnico permite acceder e indexar; el contenido responde y convence al usuario.

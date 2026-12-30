@@ -69,3 +69,11 @@ Incluso con buenas herramientas de análisis, existen fallos habituales que fren
 Cuando ya tienes varios artículos publicados, realizar periódicamente una [auditoría de contenidos](https://aicontenidosyseo.com/blog/guia-auditoria-contenidos) te permite ajustar el enfoque de tus palabras clave, consolidar páginas débiles y potenciar las URLs que están cerca de los primeros puestos.
 
 Un buen keyword research no termina en una planilla: es la brújula editorial que asegura que cada página publicada atraiga visitantes calificados y contribuya al crecimiento real de tu negocio.
+
+## Preguntas frecuentes sobre keyword research
+
+¿Qué herramientas gratuitas sirven para hacer keyword research?Puedes empezar con el autocompletado de Google, las preguntas relacionadas (People Also Ask), Google Trends, Google Keyword Planner y los datos reales de consultas en Google Search Console.
+
+¿Conviene atacar palabras clave con bajo volumen de búsqueda?Sí, especialmente si son de cola larga (long tail) y tienen alta intención comercial o transaccional. Suelen tener menos competencia y una tasa de conversión mucho más alta.
+
+¿Cada cuánto tiempo hay que actualizar la investigación de palabras clave?Lo ideal es revisarla cada 3 a 6 meses, o cada vez que lances un nuevo servicio, detectes cambios en las búsquedas de tu sector o realices una auditoría de contenidos.

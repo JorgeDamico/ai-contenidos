@@ -77,14 +77,8 @@ Evitar fallos metodológicos ahorra horas de trabajo innecesario. Prestá atenci
 
 ## Preguntas frecuentes sobre auditoría de contenidos
 
-### ¿Cuánto tiempo lleva auditar el contenido de un sitio web?
+¿Cuánto tiempo lleva auditar el contenido de un sitio web?En sitios chicos de menos de 50 URLs, el diagnóstico y la priorización pueden completarse en uno o dos días. En portales grandes con cientos de páginas, conviene dividir la auditoría por categorías temáticas.
 
-En sitios chicos de menos de 50 URLs, el diagnóstico y la priorización pueden completarse en uno o dos días. En portales grandes con cientos de páginas, conviene dividir la auditoría por categorías temáticas.
+¿Qué herramientas gratuitas sirven para una auditoría de contenido?Con Google Search Console, Google Analytics 4 y una hoja de cálculo podés realizar una auditoría completa. Para sitios de hasta 500 URLs, Screaming Frog en su versión gratuita facilita extraer títulos, encabezados y enlaces internos.
 
-### ¿Qué herramientas gratuitas sirven para una auditoría de contenido?
-
-Con Google Search Console, Google Analytics 4 y una hoja de cálculo podés realizar una auditoría completa. Para sitios de hasta 500 URLs, Screaming Frog en su versión gratuita facilita extraer títulos, encabezados y enlaces internos.
-
-### ¿Conviene eliminar artículos viejos que no tienen visitas?
-
-Solo si tratan temas sin demanda real, están desactualizados y no aportan contexto al resto del sitio. Si el tema sigue teniendo búsquedas, es preferible reescribirlo y potenciarlo en lugar de borrarlo.
+¿Conviene eliminar artículos viejos que no tienen visitas?Solo si tratan temas sin demanda real, están desactualizados y no aportan contexto al resto del sitio. Si el tema sigue teniendo búsquedas, es preferible reescribirlo y potenciarlo en lugar de borrarlo.

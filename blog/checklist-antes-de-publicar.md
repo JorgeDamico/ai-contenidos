@@ -70,3 +70,11 @@ Una vez publicado el artículo en producción, dedica dos minutos a confirmar qu
 - **Solicitud de indexación:** envía la URL desde Google Search Console para acelerar su descubrimiento y sumar la pieza a tu estrategia global de [creación de contenido SEO](https://aicontenidosyseo.com/blog/contenido).
 
 Incorporar esta lista de control antes de cada lanzamiento eleva la calidad editorial de tu sitio y reduce drásticamente el trabajo correctivo cuando realices tu próxima [auditoría de contenidos](https://aicontenidosyseo.com/blog/guia-auditoria-contenidos).
+
+## Preguntas frecuentes sobre la checklist SEO antes de publicar
+
+¿Qué pasa si publico un artículo sin optimizar metadatos ni encabezados?Google puede indexarlo igual, pero pierde claridad semántica y suele mostrar títulos o descripciones poco atractivos en los resultados, lo que reduce el CTR y las posiciones alcanzadas.
+
+¿Cuántos enlaces internos debería tener un artículo nuevo?Lo recomendable es incluir entre 2 y 4 enlaces internos salientes hacia guías o servicios relacionados, y añadir al menos 1 o 2 enlaces entrantes desde artículos ya publicados.
+
+¿Es obligatorio solicitar la indexación en Search Console cada vez que publico?No es obligatorio si tu sitemap XML y enlazado interno están bien configurados, pero hacerlo para artículos estratégicos ayuda a acelerar su descubrimiento inicial.

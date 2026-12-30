@@ -79,14 +79,8 @@ Si detectás artículos con potencial que aún no llegan a los primeros puestos,
 
 ## Preguntas frecuentes sobre contenido de calidad
 
-### ¿Cuál es la extensión ideal de un artículo SEO?
+¿Cuál es la extensión ideal de un artículo SEO?No existe un número mágico fijo. La extensión correcta es la necesaria para responder el tema de forma completa y clara sin agregar relleno.
 
-No existe un número mágico fijo. La extensión correcta es la necesaria para responder el tema de forma completa y clara sin agregar relleno.
+¿Con qué frecuencia conviene publicar en un blog?La constancia importa más que el volumen. Es preferible publicar una pieza profunda por semana que cuatro notas superficiales sin estrategia.
 
-### ¿Con qué frecuencia conviene publicar en un blog?
-
-La constancia importa más que el volumen. Es preferible publicar una pieza profunda por semana que cuatro notas superficiales sin estrategia.
-
-### ¿Cómo saber si un contenido funciona bien?
-
-Podés medir su rendimiento observando impresiones, clics y posición media en Search Console, junto con el tiempo de lectura y las consultas generadas.
+¿Cómo saber si un contenido funciona bien?Podés medir su rendimiento observando impresiones, clics y posición media en Search Console, junto con el tiempo de lectura y las consultas generadas.

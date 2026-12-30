@@ -76,3 +76,11 @@ Antes de lanzar nuevas campañas de tráfico o publicar más artículos, revisa 
 - **Rastreo e indexación:** asegura que tu sitemap esté actualizado y sin enlaces rotos que desperdicien presupuesto de rastreo.
 
 Invertir en arquitectura y velocidad web transforma tu sitio de un simple folleto digital en un activo comercial rentable. Cuando la tecnología acompaña tu estrategia de contenidos, cada mejora SEO multiplica su retorno en consultas y ventas reales.
+
+## Preguntas frecuentes sobre velocidad y arquitectura web
+
+¿Cuál es el tiempo de carga ideal para una web?El contenido principal (LCP) debería mostrarse en menos de 2,5 segundos tanto en móvil como en escritorio. Cuanto más rápido responda la página, menor será la tasa de rebote y mayor la conversión.
+
+¿Los Core Web Vitals afectan directamente al posicionamiento en Google?Sí, forman parte de las señales de experiencia de página que Google considera al evaluar resultados competidores. Un sitio rápido y estable mejora tanto el SEO como el rendimiento comercial.
+
+¿Qué es lo que más suele ralentizar una página web?Los problemas más frecuentes son imágenes pesadas sin comprimir, exceso de plugins o scripts de terceros, fuentes mal cargadas y falta de caché o prerenderizado del HTML.
