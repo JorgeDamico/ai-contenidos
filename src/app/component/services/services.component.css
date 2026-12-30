@@ -41,3 +41,11 @@
 .servicio-activo .ver-mas-label {
   color: var(--bs-secondary) !important;
 }
+
+.cabecera {
+  background-image:
+    linear-gradient(rgba(82, 174, 255, 0.2), rgba(42, 149, 255, 0.2)),
+    url('/images/importancia-velocidad-web.webp');
+  background-size: cover;
+  background-position: center;
+}

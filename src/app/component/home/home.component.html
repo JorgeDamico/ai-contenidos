@@ -3,7 +3,7 @@
     <!-- COLUMNA IZQUIERDA (HERO) -->
     <div
       class="col-12 col-md-6 d-flex flex-column justify-content-start align-items-start min-vh-100 px-4 px-md-5 py-4"
-      style="background-image: url('images/fondo-tech.webp'); background-size: cover; background-position: center;"
+      style="background-image: url('images/fondo-tech.webp'); background-size: cover; background-position: center;"      
     >
       <span
         class="badge rounded-pill bg-primary bg-opacity-10 text-primary px-3 py-2 mb-2 mt-4 mt-md-5 fw-semibold"
@@ -44,7 +44,6 @@
         <i class="bi bi-chevron-right text-secondary"></i>
       </a>
 
-      <!-- Imagen destacada centrada, tamaño controlado y responsive -->
       <div class="w-100 d-flex  mt-2 mb-4">
         <img
           src="/images/og-home.png"
@@ -59,21 +58,20 @@
       </div>
     </div>
 
-    <!-- COLUMNA DERECHA (PROPUESTA DE VALOR + ARTÍCULOS) -->
-    <div class="col-12 col-md-6" style="background-color: #f8f9fa;">
+    <div class="col-12 col-md-6 der">
       <div class="row">
         <section class="container my-5 py-4" style="border-radius: 10px;">
           <div class="row justify-content-center">
             <div class="col-12 col-md-10 col-lg-8">
-              <h2 class="fw-bold text-body-secondary mb-3">
+              <h2 class="fw-bold text-warning mb-3">
                 Tecnología y posicionamiento para hacer crecer su negocio
               </h2>
 
-              <p class="lead text-muted mb-4">
+              <p class="lead text-muted mb-4" style="color: white !important;">
                 Tener presencia digital hoy exige más que una web estática: necesita plataformas rápidas, sistemas que optimicen sus procesos y una estrategia SEO que conecte su empresa con quienes buscan sus servicios en Google.
               </p>
 
-              <p class="text-body-secondary mb-4">
+              <p class="text-body-secondary mb-4" style="color: white !important;">
                 Desarrollamos sitios corporativos, sistemas a medida y estrategias de
                 <strong>contenido optimizado y SEO técnico</strong> que construyen un activo digital duradero, mejorando la conversión y la autoridad de su marca las 24 horas.
               </p>
@@ -85,7 +83,7 @@
                     class="d-flex flex-column justify-content-between p-3 bg-white border rounded-3 text-decoration-none shadow-sm h-100"
                   >
                     <div>
-                      <span class="badge bg-primary bg-opacity-10 text-primary mb-2">Guía SEO</span>
+                      <span class="badge bg-primary bg-opacity-10 text-primary mb-2 badge-post">Guía SEO</span>
                       <h3 class="h6 fw-bold text-dark mb-1">¿Qué es el SEO?</h3>
                       <p class="small text-muted mb-3">
                         Aprende cómo posicionarte en Google sin pagar anuncios.
@@ -120,8 +118,9 @@
         </section>
       </div>
     </div>
+ 
 
-    <!-- NUEVA SECCIÓN: SERVICIOS PRINCIPALES (DESARROLLO WEB, SISTEMAS Y SEO) -->
+<!-- NUEVA SECCIÓN: SERVICIOS PRINCIPALES (DESARROLLO WEB, SISTEMAS Y SEO) -->
     <div class="col-12 py-5 px-4 px-md-5 bg-white border-top">
       <div class="container">
         <div class="text-center mb-5">
@@ -234,5 +233,6 @@
         </div>
       </div>
     </div>
+    <app-contact></app-contact>
   </div>
 </div>
