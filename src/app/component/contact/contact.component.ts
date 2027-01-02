@@ -20,11 +20,11 @@ export class ContactComponent {
 
   ngOnInit(): void {
 
-    this.seoService.updateSeo(
+    /* this.seoService.updateSeo(
       'Contacto y Presupuesto de Contenidos SEO | AI Contenidos',
       'Contacta con AI Contenidos para mejorar el posicionamiento SEO y la visibilidad de su sitio web.',
       `${environment.siteUrl}/contact/`
-    );
+    ); */
 
   }
 
